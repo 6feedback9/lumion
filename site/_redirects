@@ -1,7 +1,8 @@
-https://www.lumiwebagency.com/* https://lumiwebagency.com/:splat 301!
-http://www.lumiwebagency.com/* https://lumiwebagency.com/:splat 301!
-http://lumiwebagency.com/* https://lumiwebagency.com/:splat 301!
-
+/blog /blog/ 301
+/en/blog /en/blog/ 301
+/ /index.html 200
+/blog/ /blog/index.html 200
+/en/blog/ /en/blog/index.html 200
 # UA pages — clean URLs without .html
 /services /services.html 301
 /platforms /platforms.html 301
@@ -34,7 +35,7 @@ http://lumiwebagency.com/* https://lumiwebagency.com/:splat 301!
 /en/try-on /en/try-on.html 301
 
 # EN home — also cover the trailing-slash form
-/en/ /en/index.html 301
+/en/ /en/index.html 200
 
 # UA blog posts — clean URLs without .html
 /blog/chomu-sayt-ne-prynosyt-zayavok-2026 /blog/chomu-sayt-ne-prynosyt-zayavok-2026.html 301
