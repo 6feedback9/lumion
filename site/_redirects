@@ -1,0 +1,76 @@
+/blog /blog/ 301
+/en/blog /en/blog/ 301
+/ /index.html 200
+/blog/ /blog/index.html 200
+/en/blog/ /en/blog/index.html 200
+# UA pages — clean URLs without .html
+/services /services.html 301
+/platforms /platforms.html 301
+/cases /cases.html 301
+/partners /partners.html 301
+/contact /contact.html 301
+/about /about.html 301
+/privacy /privacy.html 301
+/terms /terms.html 301
+/cookies /cookies.html 301
+
+# EN pages — clean URLs without .html
+/en/services /en/services.html 301
+/en/platforms /en/platforms.html 301
+/en/cases /en/cases.html 301
+/en/partners /en/partners.html 301
+/en/contact /en/contact.html 301
+/en/about /en/about.html 301
+/en/privacy /en/privacy.html 301
+/en/terms /en/terms.html 301
+/en/cookies /en/cookies.html 301
+/en /en/index.html 301
+
+# UA add-on pages — clean URLs without .html
+/addons /addons.html 301
+/try-on /try-on.html 301
+
+# EN add-on pages — clean URLs without .html
+/en/addons /en/addons.html 301
+/en/try-on /en/try-on.html 301
+
+# EN home — also cover the trailing-slash form
+/en/ /en/index.html 200
+
+# UA blog posts — clean URLs without .html
+/blog/chomu-sayt-ne-prynosyt-zayavok-2026 /blog/chomu-sayt-ne-prynosyt-zayavok-2026.html 301
+/blog/geo-optymizatsiya-2026 /blog/geo-optymizatsiya-2026.html 301
+/blog/sayt-dlya-restoranu-pid-klyuch-2026 /blog/sayt-dlya-restoranu-pid-klyuch-2026.html 301
+/blog/seo-dlya-maloho-biznesu-2026 /blog/seo-dlya-maloho-biznesu-2026.html 301
+/blog/shopify-vs-horoshop-vs-weblium-2026 /blog/shopify-vs-horoshop-vs-weblium-2026.html 301
+/blog/skilky-koshtuye-sayt-2026 /blog/skilky-koshtuye-sayt-2026.html 301
+/blog/telegram-boty-dlya-biznesu-2026 /blog/telegram-boty-dlya-biznesu-2026.html 301
+/blog/trendy-veb-dyzaynu-2026 /blog/trendy-veb-dyzaynu-2026.html 301
+/blog/yak-pereviryty-seo-sayta-2026 /blog/yak-pereviryty-seo-sayta-2026.html 301
+/blog/yak-potrapyty-v-google-discover-2026 /blog/yak-potrapyty-v-google-discover-2026.html 301
+/blog/ai-ta-neyromerezhі-u-veb-rozrobci-2026 /blog/ai-ta-neyromerezhі-u-veb-rozrobci-2026.html 301
+
+# EN blog posts — clean URLs without .html
+/en/blog/ai-in-web-development-2026 /en/blog/ai-in-web-development-2026.html 301
+/en/blog/geo-optimization-2026 /en/blog/geo-optimization-2026.html 301
+/en/blog/how-to-check-seo-2026 /en/blog/how-to-check-seo-2026.html 301
+/en/blog/how-to-get-into-google-discover-2026 /en/blog/how-to-get-into-google-discover-2026.html 301
+/en/blog/restaurant-website-2026 /en/blog/restaurant-website-2026.html 301
+/en/blog/seo-for-small-business-2026 /en/blog/seo-for-small-business-2026.html 301
+/en/blog/shopify-vs-horoshop-vs-weblium-2026 /en/blog/shopify-vs-horoshop-vs-weblium-2026.html 301
+/en/blog/telegram-bots-for-business-2026 /en/blog/telegram-bots-for-business-2026.html 301
+/en/blog/web-design-trends-2026 /en/blog/web-design-trends-2026.html 301
+/en/blog/website-cost-2026 /en/blog/website-cost-2026.html 301
+/en/blog/why-website-not-converting-2026 /en/blog/why-website-not-converting-2026.html 301
+/process /services.html 301
+/process.html /services.html 301
+/approach /services.html 301
+/approach.html /services.html 301
+/support /services.html 301
+/support.html /services.html 301
+/en/process /en/services.html 301
+/en/process.html /en/services.html 301
+/en/approach /en/services.html 301
+/en/approach.html /en/services.html 301
+/en/support /en/services.html 301
+/en/support.html /en/services.html 301
