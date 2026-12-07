@@ -10,7 +10,7 @@ A=2fb0932700321b87ac2a99a542bfe343
 D=18d14016-38d4-4a6b-b4fa-239de52f1209
 mkdir -p /vercel/api /vercel/dep /vercel/prev
 cd /vercel/api
-for f in admin-v2.css admin-v2.js; do curl -sf -o $f $R/$f; done
+for f in admin-v2.css admin-v2.js admin-v3.css admin-v3.js; do curl -sf -o $f $R/$f; done
 q() { curl -s -X POST https://api.cloudflare.com/client/v4/accounts/$A/d1/database/$D/query \
   -H "Authorization: Bearer $CLOUDFLARE_API_TOKEN" -H 'Content-Type: application/json' -d "{\"sql\":\"$1\"}"; }
 q "select image_url, image_url_mobile from banners union all select photo, null from instructors" > /vercel/urls.json
