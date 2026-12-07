@@ -247,7 +247,7 @@ function buildLayoutEditor(card, placement, b){
     const root = paneLook.querySelector(`.lv-dev[data-dev="${dev}"]`);
     const g = geom(dev), s = S[dev], pc = dev === 'd';
     const pv = root.querySelector('.lv-pv'), fr = root.querySelector('.lv-frame');
-    const k = LV3.previewH / g.H;
+    const k = previewScale(dev);
     pv.style.width = (g.W * k) + 'px'; pv.style.height = (g.H * k) + 'px';
     fr.style.width = g.W + 'px'; fr.style.height = g.H + 'px'; fr.style.transform = `scale(${k})`;
 
@@ -342,6 +342,20 @@ function buildLayoutEditor(card, placement, b){
     }
     root.querySelectorAll('[data-role=read] button').forEach(bn => bn.classList.toggle('on', bn.dataset.v === s.read));
     root._geom = { k, w, h, bw: free.offsetWidth, bh: free.offsetHeight, innerW, sep };
+  }
+  // the computer preview fills the width of its box; the phone takes the
+  // same height (or less, if its narrower box can't fit that)
+  function stageInner(dev){
+    const st = paneLook.querySelector(`.lv-dev[data-dev="${dev}"] .lv-stage`);
+    const cs = getComputedStyle(st);
+    return st.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+  }
+  function previewScale(dev){
+    const D = LV3.d, M = LV3.m;
+    const deskH = Math.max(160, stageInner("d")) / D.W * D.H;
+    if (dev === 'd') return deskH / D.H;
+    const phoneH = Math.min(deskH, Math.max(120, stageInner('m') - 12) / M.W * M.H);
+    return phoneH / M.H;
   }
   function renderAllDev(){ if (paneLook.classList.contains('on')) { renderDev('d'); renderDev('m'); } }
   card._lv3.render = renderAllDev;
