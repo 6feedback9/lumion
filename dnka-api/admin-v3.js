@@ -104,11 +104,10 @@ function lv3DeviceHtml(dev){
           <div class="lv-head">${pc ? 'шапка і меню сайту' : 'шапка сайту'}</div>
           <div class="lv-col"><h2 class="lv-h"></h2><p class="lv-p"></p><span class="lv-btn"></span></div>
           <span class="lv-btn lv-free"></span>
-          <div class="lv-guides"></div>
         </div>
       </div>
     </div>
-    <div class="lv-hint">✥ Тягніть мишкою текст або кнопку — вони чіпляються до ліній лінійки (Alt — без чіпляння)</div>
+    <div class="lv-hint">✥ Тягніть мишкою текст або кнопку</div>
     <div class="lv-warn" data-role="warn">Текст або кнопка заходить під шапку сайту — натисніть «Вгорі» або опустіть нижче.</div>
 
     <div class="lv-set lv-sepbox">
@@ -195,7 +194,6 @@ function buildLayoutEditor(card, placement, b){
       <div class="lv-toolbar">
         <span class="lv-tl"><span class="lv-lbl">Тексти сайту</span><span class="lv-seg" data-role="lang"><button type="button" data-l="pl" class="on">PL</button><button type="button" data-l="en">EN</button><button type="button" data-l="uk">UA</button></span></span>
         <span class="lv-tl"><span class="lv-lbl">Мишкою рухаю</span><span class="lv-seg" data-role="mode"><button type="button" data-m="text" class="on">Текст / кнопку</button><button type="button" data-m="img">Фото</button></span></span>
-        <span class="lv-tl"><button type="button" class="lv-switch lv-ruler-sw" data-role="ruler"><span class="lv-tg"></span><span><b>Лінійка</b></span></button></span>
       </div>
       <div class="lv-dirty">Є незбережені зміни — на сайті з'являться після «Зберегти» внизу.</div>
       <div class="lv-devices">${lv3DeviceHtml('d')}${lv3DeviceHtml('m')}</div>
@@ -344,57 +342,7 @@ function buildLayoutEditor(card, placement, b){
     }
     root.querySelectorAll('[data-role=read] button').forEach(bn => bn.classList.toggle('on', bn.dataset.v === s.read));
     root._geom = { k, w, h, bw: free.offsetWidth, bh: free.offsetHeight, innerW, sep };
-    const boxes = [{ l: parseFloat(col.style.left) || 0, t: parseFloat(col.style.top) || 0, w, h }];
-    if (sep) boxes.push({ l: parseFloat(free.style.left) || 0, t: parseFloat(free.style.top) || 0, w: free.offsetWidth, h: free.offsetHeight });
-    drawGuides(root, dev, boxes);
   }
-  // ---- ruler & guides: margins, centre, under the site header, bottom
-  // above the slider dots. The text block / button «sticks» to them while
-  // dragging (and to 5% steps), so every banner gets the same spots.
-  let rulerOn = true;
-  try { rulerOn = localStorage.getItem('lv3-ruler') !== '0'; } catch (e) {}
-  function guideLines(dev){
-    const g = geom(dev);
-    const top = g.head + 12, bottom = g.H - (g.reserved - g.top), mid = (g.top + bottom) / 2;
-    return {
-      v: [[g.side, 'відступ зліва'], [g.W / 2, 'центр'], [g.W - g.side, 'відступ справа']],
-      h: [[top, 'під шапкою'], [mid, 'середина'], [bottom, 'низ']],
-    };
-  }
-  function drawGuides(root, dev, boxes){
-    const el = root.querySelector('.lv-guides');
-    el.style.display = rulerOn ? '' : 'none';
-    if (!rulerOn) return;
-    const g = geom(dev), L = guideLines(dev), pc = dev === 'd';
-    const fs = pc ? 15 : 13;
-    const near = (a, b) => Math.abs(a - b) < 1.5;
-    const hitV = x => boxes.some(bx => near(bx.l, x) || near(bx.l + bx.w / 2, x) || near(bx.l + bx.w, x));
-    const hitH = y => boxes.some(bx => near(bx.t, y) || near(bx.t + bx.h / 2, y) || near(bx.t + bx.h, y));
-    let html = '';
-    for (const [x, label] of L.v) {
-      if (!pc && label === 'центр') continue; // on phones the text spans the width
-      html += `<div class="lv-gv${hitV(x) ? ' hit' : ''}" style="left:${x}px">${pc ? `<span class="${x > g.W / 2 ? 'r' : ''}" style="font-size:${fs}px;top:${g.head + 48}px">${label}</span>` : ''}</div>`;
-    }
-    for (const [y, label] of L.h) html += `<div class="lv-gh${hitH(y) ? ' hit' : ''}" style="top:${y}px"><span style="font-size:${fs}px">${label}</span></div>`;
-    // ruler along the top and the left edge, 0–100 % of the text area
-    const innerW = g.W - 2 * g.side, y0 = g.top, y1 = g.H - (g.reserved - g.top);
-    let rt = '', rl = '';
-    for (let i = 0; i <= 20; i++) {
-      const big = i % 5 === 0, x = g.side + innerW * i / 20, y = y0 + (y1 - y0) * i / 20;
-      rt += `<i class="${big ? 'b' : ''}" style="left:${x}px">${big && pc ? `<em style="font-size:${fs}px">${i * 5}</em>` : ''}</i>`;
-      rl += `<i class="${big ? 'b' : ''}" style="top:${y}px">${big && pc ? `<em style="font-size:${fs}px">${i * 5}</em>` : ''}</i>`;
-    }
-    // phones: the text always spans the width, so only the up/down scale
-    html += (pc ? `<div class="lv-rt">${rt}</div>` : '') + `<div class="lv-rl${pc ? '' : ' thin'}">${rl}</div>`;
-    el.innerHTML = html;
-  }
-  // snapping: preset spots first, then 5% steps; hold Alt for free movement
-  function snap(v, targets, free){
-    if (free) return v;
-    for (const t of targets) if (Math.abs(v - t) <= 2.5) return t;
-    return Math.max(0, Math.min(100, Math.round(v / 5) * 5));
-  }
-
   // the computer preview fills the width of its box; the phone takes the
   // same height (or less, if its narrower box can't fit that)
   function stageInner(dev){
@@ -423,17 +371,9 @@ function buildLayoutEditor(card, placement, b){
   paneLook.querySelectorAll('[data-role=mode] button').forEach(bn => bn.addEventListener('click', () => {
     mode = bn.dataset.m;
     paneLook.querySelectorAll('[data-role=mode] button').forEach(x => x.classList.toggle('on', x === bn));
-    paneLook.querySelectorAll('.lv-hint').forEach(x => x.textContent = mode === 'text' ? '✥ Тягніть мишкою текст або кнопку — вони чіпляються до ліній лінійки (Alt — без чіпляння)' : '✥ Тягніть фото, щоб зсунути кадр');
+    paneLook.querySelectorAll('.lv-hint').forEach(x => x.textContent = mode === 'text' ? '✥ Тягніть мишкою текст або кнопку' : '✥ Тягніть фото, щоб зсунути кадр');
     paneLook.classList.toggle('mode-img', mode === 'img');
   }));
-  const rulerSw = paneLook.querySelector('[data-role=ruler]');
-  rulerSw.classList.toggle('on', rulerOn);
-  rulerSw.addEventListener('click', () => {
-    rulerOn = !rulerOn;
-    rulerSw.classList.toggle('on', rulerOn);
-    try { localStorage.setItem('lv3-ruler', rulerOn ? '1' : '0'); } catch (e) {}
-    renderAllDev();
-  });
 
   for (const dev of ['d', 'm']) {
     const root = paneLook.querySelector(`.lv-dev[data-dev="${dev}"]`);
@@ -508,14 +448,12 @@ function buildLayoutEditor(card, placement, b){
         if (!lv3Num(s.iz)) s.iz = 100;
       } else if (drag.what === 'btn') {
         const fw = Math.max(1, G.innerW - G.bw), fh = Math.max(1, g.H - g.reserved - G.bh);
-        const topY = presetY(dev, G.bh, g.head + 12);
-        s.bx = lv3Clamp(snap(drag.bx + dx / fw * 100, [0, 50, 100], e.altKey));
-        s.by = lv3Clamp(snap(drag.by + dy / fh * 100, [topY, 50, 100], e.altKey));
+        s.bx = lv3Clamp(drag.bx + dx / fw * 100);
+        s.by = lv3Clamp(drag.by + dy / fh * 100);
       } else {
         const fw = Math.max(1, G.innerW - G.w), fh = Math.max(1, g.H - g.reserved - G.h);
-        const topY = presetY(dev, G.h, g.head + 12);
-        if (pc) s.tx = lv3Clamp(snap(drag.tx + dx / fw * 100, [0, 50, 100], e.altKey));
-        s.ty = lv3Clamp(snap(drag.ty + dy / fh * 100, [topY, 50, 100], e.altKey));
+        if (pc) s.tx = lv3Clamp(drag.tx + dx / fw * 100);
+        s.ty = lv3Clamp(drag.ty + dy / fh * 100);
       }
       markDirty();
       renderDev(dev);
