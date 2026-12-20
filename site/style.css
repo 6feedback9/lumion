@@ -6951,3 +6951,27 @@ a.offer-pill:hover{color:var(--accent-fg)}
 @media (max-width:560px){
   .offer-pill,.case-filter,.blog-filter,.home-services-links .card-link{padding:9px 14px;font-size:13.5px}
 }
+
+/* ===== ВІДСТУПИ В БЛОЗІ ТА СІТКАХ — ТА САМА ШКАЛА ===== */
+.article-body h2{margin-top:56px;margin-bottom:20px}
+.article-body h3{margin-top:32px;margin-bottom:12px}
+.article-body .article-cta,.article-body .article-cta-box,.article-body .cta-inline{margin-top:40px;margin-bottom:40px}
+.blog-index-grid{gap:32px}
+.blog-hero__meta{gap:16px;margin-bottom:24px}
+.blog-hero__inner>.eyebrow{margin-bottom:32px}
+.platforms-grid{gap:24px}
+.cases-grid{gap:32px}
+.svc-page .container>.feat-grid{margin-top:16px}
+.article-body li>ul,.article-body li>ol{margin-top:12px;margin-bottom:0}
+@media (max-width:900px){
+  .article-body h2{margin-top:40px;margin-bottom:16px}
+  .article-body h3{margin-top:28px}
+  .article-body .article-cta,.article-body .article-cta-box,.article-body .cta-inline{margin-top:32px;margin-bottom:32px}
+  .blog-index-grid{gap:24px}
+  .platforms-grid{gap:20px}
+  .cases-grid{gap:24px}
+}
+.blog-hero__inner>.eyebrow{margin-top:32px}
+.blog-index-grid{align-items:stretch}
+.blog-index-grid>.blog-card{height:100%}
+.blog-hero__meta{row-gap:12px}
