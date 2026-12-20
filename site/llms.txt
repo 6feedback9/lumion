@@ -9,6 +9,7 @@
 - [GEO / AI search optimization](https://lumiwebagency.com/services/geo.html): getting into ChatGPT, Gemini and Google AI Overviews answers
 - [CRM integrations](https://lumiwebagency.com/services/crm.html)
 - [Redesign](https://lumiwebagency.com/services/redesign.html)
+- [Website migration](https://lumiwebagency.com/services/website-migration.html)
 - [Landing page](https://lumiwebagency.com/services/landing.html)
 - [Business card website](https://lumiwebagency.com/services/business-card-website.html)
 - [Website support](https://lumiwebagency.com/services/website-support.html)

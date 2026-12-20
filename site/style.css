@@ -6803,3 +6803,46 @@ html[data-theme="light"]{background:#f7f4ee}
   .hs b{margin:0 0 3px;font-size:16.5px}
   .hs p{font-size:13.5px;line-height:1.45}
 }
+
+/* ===== Випадаюче меню «Послуги» ===== */
+.nav-drop{position:relative;display:flex;align-items:center}
+.nav-drop__top{display:inline-flex;align-items:center;gap:6px}
+.nav-drop__top::after{content:"";width:6px;height:6px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:rotate(45deg) translateY(-2px);opacity:.55;transition:transform .18s ease,opacity .18s ease}
+.nav-drop:hover .nav-drop__top::after,.nav-drop:focus-within .nav-drop__top::after{opacity:1;transform:rotate(225deg) translateY(-3px)}
+.nav-drop__menu{position:absolute;top:100%;left:-18px;transform:translateY(6px);margin-top:10px;
+  opacity:0;visibility:hidden;pointer-events:none;transition:opacity .18s ease,transform .18s ease,visibility .18s;
+  background:var(--card);border:1px solid var(--line-strong);border-radius:20px;
+  box-shadow:0 26px 60px rgba(0,0,0,.28);padding:22px 24px;z-index:1200}
+.nav-drop::after{content:"";position:absolute;top:100%;left:0;right:0;height:16px}
+.nav-drop:hover .nav-drop__menu,.nav-drop:focus-within .nav-drop__menu{opacity:1;visibility:visible;pointer-events:auto;transform:translateY(0)}
+.nav-drop__cols{display:block;column-count:2;column-gap:40px;width:max-content}
+.nav-drop__group{display:grid;gap:7px;align-content:start;break-inside:avoid;margin-bottom:18px}
+.nav-drop__group:last-child{margin-bottom:0}
+.nav-drop__label{font-size:11px;letter-spacing:.13em;text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+.nav--pill .nav-drop__menu a{display:block;white-space:nowrap;font-size:14.5px;color:var(--t1);opacity:1;padding:2px 0}
+.nav--pill .nav-drop__menu a:hover{color:var(--accent-fg)}
+@media (max-width:1100px){.nav-drop__cols{column-count:1}}
+
+/* мобільна шухляда */
+.md-svc{display:grid;gap:10px}
+.md-svc__cols{display:grid;gap:14px;padding:4px 0 6px 14px;border-left:1px solid var(--line)}
+.md-svc__group{display:grid;gap:6px}
+.md-svc__group .nav-drop__label{margin:0}
+.mobile-drawer__nav .md-svc__cols a{font-size:15px;opacity:.85}
+
+/* контакти в шапці */
+.nav-contacts{display:inline-flex;align-items:center;gap:10px;margin-right:4px}
+.nav-contacts a{display:inline-flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;border:1px solid var(--line-strong);color:var(--t1);transition:border-color .18s ease,color .18s ease}
+.nav-contacts a:hover{border-color:var(--accent-fg);color:var(--accent-fg)}
+.nav-contacts svg{width:16px;height:16px;display:block}
+.nav-contacts .nav-phone{width:auto;padding:0 14px;border-radius:999px;font-size:13.5px;font-weight:600;white-space:nowrap}
+@media (max-width:1560px){.nav-contacts .nav-phone{display:none}}
+@media (max-width:980px){.nav-contacts{display:none}}
+
+.nav--pill a,.nav--pill .nav-drop__top{white-space:nowrap}
+@media (max-width:1320px){.nav--pill{gap:13px}}
+.mobile-drawer__nav .md-svc__cols a{background:none!important;border:0!important;box-shadow:none!important;
+  padding:5px 0!important;font-size:15px;font-weight:500;opacity:.85;border-radius:0!important;min-height:0!important}
+.mobile-drawer__nav .md-svc__cols a:hover,.mobile-drawer__nav .md-svc__cols a:active{opacity:1;color:var(--accent-fg)}
+.md-svc__cols{padding-left:12px}
+.md-svc__group{gap:2px}
