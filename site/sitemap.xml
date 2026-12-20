@@ -478,6 +478,12 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://lumiwebagency.com/services/corporate-website.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://lumiwebagency.com/services/business-card-website.html</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
@@ -502,6 +508,14 @@
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="uk" href="https://lumiwebagency.com/services/landing.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://lumiwebagency.com/en/services/landing.html"/>
+  </url>
+  <url>
+    <loc>https://lumiwebagency.com/en/services/corporate-website.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://lumiwebagency.com/services/landing.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lumiwebagency.com/en/services/corporate-website.html"/>
   </url>
   <url>
     <loc>https://lumiwebagency.com/en/services/business-card-website.html</loc>

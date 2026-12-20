@@ -10,7 +10,8 @@
 - [CRM integrations](https://lumiwebagency.com/services/crm.html)
 - [Redesign](https://lumiwebagency.com/services/redesign.html)
 - [Website migration](https://lumiwebagency.com/services/website-migration.html)
-- [Landing page](https://lumiwebagency.com/services/landing.html)
+- [Landing page](https://lumiwebagency.com/services/landing.html
+- Корпоративний сайт: https://lumiwebagency.com/services/corporate-website.html)
 - [Business card website](https://lumiwebagency.com/services/business-card-website.html)
 - [Website support](https://lumiwebagency.com/services/website-support.html)
 - [Chatbots](https://lumiwebagency.com/services/chatbots.html)
