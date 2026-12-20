@@ -6779,3 +6779,7 @@ html[data-theme="light"]{background:#f7f4ee}
 .svc-page .cx-grid{margin-bottom:16px}
 @media(max-width:900px){.svc-page .feat-grid{grid-template-columns:repeat(2,1fr)}.svc-page .svc-split{grid-template-columns:1fr;gap:28px}}
 @media(max-width:560px){.svc-page .feat-grid{grid-template-columns:1fr}.svc-page .section{padding:40px 0}}
+.svc-page .page-hero{padding-top:56px;padding-bottom:0}
+.svc-page .page-hero .section-head p{margin:0 0 28px;max-width:720px}
+.svc-page .page-hero h1{margin-bottom:18px}
+.svc-page .page-hero .eyebrow{margin-bottom:18px}
