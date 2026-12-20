@@ -7057,3 +7057,8 @@ a.offer-pill:hover{color:var(--accent-fg)}
 .section .container>.blog-cards{margin-top:0}
 /* крихти на сторінках послуг переносяться, а не обрізаються */
 .svc-page .page-hero .eyebrow{white-space:normal;overflow-x:visible;flex-wrap:wrap;row-gap:4px;line-height:1.5}
+/* ритм у першому екрані сторінок послуг: текст тримається разом, кнопка окремо */
+.svc-page .page-hero .section-head>p{margin:0}
+.svc-page .page-hero .section-head>p+p{margin-top:12px;font-size:15px}
+.svc-page .page-hero .section-head>.btn{margin-top:24px}
+.svc-page .page-hero .section-head{margin-bottom:0}
