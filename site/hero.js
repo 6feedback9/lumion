@@ -1,7 +1,7 @@
 (function(){
   var hero=document.getElementById('lhHero'),cv=document.getElementById('lhCanvas');
   if(!hero||!cv)return;
-  var gl=cv.getContext('webgl',{antialias:false,alpha:false});
+  var gl=cv.getContext('webgl',{antialias:true,alpha:false});
   if(!gl)return;
   var root=document.documentElement,run=true,vis=true,t0=performance.now();
   var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -14,7 +14,7 @@
   'col+=(cc-bg*0.)*exp(-abs(p.y-y0)*9.)*mix(.5,.22,L);'+
   'col+=cc*exp(-max(p.y-y0,0.)*3.2)*mix(.10,.06,L);'+
   'if(p.y<y0){float z=1./(y0-p.y);float x=p.x*z;float gx=abs(fract(x*.5)-.5),gz=abs(fract(z*.45+T*.3)-.5);'+
-  'float w=.012+.0025*z;float ln=smoothstep(w,0.,gx)+smoothstep(w*.9,0.,gz);ln*=smoothstep(28.,4.,z)*mix(.8,1.,smoothstep(.02,.25,y0-p.y));'+
+  'float w=max(.012+.0025*z,1.45*z/R.y);float ln=smoothstep(w,0.,gx)+smoothstep(w*.9,0.,gz);ln*=smoothstep(28.,4.,z)*mix(.8,1.,smoothstep(.02,.25,y0-p.y));'+
   'col=mix(col,cc,clamp(ln*mix(.7,.55,L),0.,1.));}'+
   'col+=(hash(gl_FragCoord.xy+fract(T)*97.)-.5)*mix(.03,.015,L);gl_FragColor=vec4(col,1.);}';
   function sh(t,s){var o=gl.createShader(t);gl.shaderSource(o,s);gl.compileShader(o);return o}
@@ -26,7 +26,7 @@
   var b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,1,-1,-1,1,1,1]),gl.STATIC_DRAW);
   var a=gl.getAttribLocation(pr,'a');gl.enableVertexAttribArray(a);gl.vertexAttribPointer(a,2,gl.FLOAT,false,0,0);
   var uR=gl.getUniformLocation(pr,'R'),uT=gl.getUniformLocation(pr,'T'),uL=gl.getUniformLocation(pr,'L');
-  function size(){var r=hero.getBoundingClientRect(),d=Math.min(window.devicePixelRatio||1,1);var m=Math.sqrt(900000/Math.max(1,r.width*r.height*d*d));if(m<1)d*=m;cv.width=Math.max(2,Math.round(r.width*d));cv.height=Math.max(2,Math.round(r.height*d));gl.viewport(0,0,cv.width,cv.height);draw(performance.now())}
+  function size(){var r=hero.getBoundingClientRect(),d=Math.min(window.devicePixelRatio||1,2);var m=Math.sqrt(2600000/Math.max(1,r.width*r.height*d*d));if(m<1)d*=m;cv.width=Math.max(2,Math.round(r.width*d));cv.height=Math.max(2,Math.round(r.height*d));gl.viewport(0,0,cv.width,cv.height);draw(performance.now())}
   function draw(ts){
     gl.uniform2f(uR,cv.width,cv.height);gl.uniform1f(uT,reduce?2:(ts-t0)/1000);
     gl.uniform1f(uL,root.getAttribute('data-theme')==='light'?1:0);gl.drawArrays(gl.TRIANGLE_STRIP,0,4)}
