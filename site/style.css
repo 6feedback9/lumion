@@ -6994,3 +6994,40 @@ a.offer-pill:hover{color:var(--accent-fg)}
 /* Дати в картках блогу приховані: schema.org datePublished лишається точною */
 .blog-card__date,.blog-card__sep,.blog-card__dot{display:none}
 .blog-card__meta{gap:0}
+
+/* ===== Блок результату клієнта (цифри + графіки) ===== */
+.rz-sec .section-head p{margin:12px 0 0;color:var(--t3);max-width:62ch;font-size:15.5px;line-height:1.5}
+.rz-kpis{display:grid;grid-template-columns:1fr;gap:14px;margin-top:28px}
+.rz-kpi{padding:20px 22px;border:1px solid var(--line-strong);border-radius:18px;background:var(--card)}
+.rz-kpi strong{display:block;font-size:clamp(28px,6vw,38px);font-weight:800;letter-spacing:-.03em;line-height:1;color:var(--t1)}
+.rz-kpi span{display:block;margin-top:9px;font-size:13.5px;line-height:1.4;color:var(--t3)}
+.rz-kpi--lead{border-color:var(--accent-fg)}
+.rz-kpi--lead strong{color:var(--accent-fg)}
+.rz-charts{display:grid;grid-template-columns:1fr;gap:18px;margin-top:28px}
+.rz-card{margin:0;padding:20px 18px 14px;border:1px solid var(--line-strong);border-radius:20px;background:var(--card);min-width:0}
+.rz-card figcaption{display:grid;gap:4px;margin-bottom:16px}
+.rz-card figcaption b{font-size:15.5px;font-weight:650;letter-spacing:-.01em;color:var(--t1)}
+.rz-card figcaption span{font-size:12px;color:var(--t3);letter-spacing:.01em}
+.rz-chart{display:block;width:100%;height:auto;overflow:visible}
+.rz-grid{stroke:rgba(var(--ink),.12);stroke-width:1}
+.rz-track{fill:rgba(var(--ink),.07)}
+.rz-ax{font-size:11px;fill:var(--t3);text-anchor:middle;font-family:var(--font-mono)}
+.rz-ax--y{text-anchor:end}
+.rz-val{font-size:12.5px;font-weight:700;fill:var(--t1);text-anchor:middle;font-family:var(--font-mono)}
+.rz-val--h{text-anchor:start}
+.rz-lab{font-size:13px;fill:var(--t2);text-anchor:end}
+.rz-lab.rz-row--lead{fill:var(--t1);font-weight:650}
+.rz-val--h.rz-row--lead{fill:var(--accent-fg)}
+.rz-note{margin:22px 0 0;font-size:12.5px;line-height:1.5;color:var(--t3);max-width:78ch}
+.rz-note a{color:var(--accent-fg);text-decoration:underline;text-underline-offset:3px}
+@media (min-width:760px){
+  .rz-kpis{grid-template-columns:repeat(3,1fr);gap:16px}
+  .rz-card{padding:24px 24px 16px}
+}
+@media (min-width:1060px){
+  .rz-charts{grid-template-columns:1fr 1fr;gap:20px}
+}
+@media (max-width:620px){
+  .rz-lab{font-size:11.5px}
+  .rz-ax{font-size:10px}
+}
