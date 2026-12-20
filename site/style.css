@@ -7084,3 +7084,20 @@ a.offer-pill:hover{color:var(--accent-fg)}
 .blog-hero__inner>.eyebrow{margin-top:0}
 .blog-hero__breadcrumbs{margin-bottom:15px}
 .blog-hero__inner>.blog-hero__meta{margin-top:1px}
+
+/* список послуг на головній: прості рядки-посилання замість акордеона */
+.svc-list{display:grid;gap:0;border-top:1px solid var(--line-strong)}
+.svc-row--link{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:4px 16px;
+  padding:18px 0;border-bottom:1px solid var(--line-strong);text-decoration:none;color:inherit;
+  transition:padding-left .18s ease,background-color .18s ease}
+.svc-row--link:hover{padding-left:10px;background:rgba(var(--ink),.03)}
+.svc-row--link .svc-row__num{grid-column:1;grid-row:1;font-family:var(--font-mono);font-size:12px;color:var(--accent-fg);letter-spacing:.08em}
+.svc-row--link .svc-row__title{grid-column:2;grid-row:1;font-size:clamp(17px,2.2vw,21px);font-weight:700;letter-spacing:-.02em}
+.svc-row--link .svc-row__tags{grid-column:2;grid-row:2;font-size:13px;color:var(--t3);line-height:1.4}
+.svc-row--link .svc-row__arrow{grid-column:3;grid-row:1;color:var(--t3);font-size:16px}
+.svc-row--link:hover .svc-row__arrow{color:var(--accent-fg)}
+@media (min-width:760px){
+  .svc-row--link{grid-template-columns:auto minmax(0,1fr) minmax(0,1fr) auto;gap:0 24px;padding:20px 0}
+  .svc-row--link .svc-row__tags{grid-column:3;grid-row:1;text-align:left}
+  .svc-row--link .svc-row__arrow{grid-column:4}
+}
