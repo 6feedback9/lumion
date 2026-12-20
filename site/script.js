@@ -116,11 +116,33 @@ if (form) {
       formSuccess.textContent = '';
     }
 
+    const isEn = window.location.pathname.startsWith('/en/');
+    const emailVal = form.querySelector('#email')?.value.trim() || '';
+    const phoneVal = form.querySelector('#phone')?.value.trim() || '';
+
+    if (!phoneVal && !emailVal) {
+      if (formSuccess) {
+        formSuccess.textContent = isEn
+          ? 'Please leave a phone number or an email so we can reply.'
+          : 'Залиште телефон або email, щоб ми могли відповісти.';
+        formSuccess.classList.add('is-visible');
+      }
+      if (submitButton) {
+        submitButton.disabled = false;
+        submitButton.textContent = isEn ? 'Send request' : 'Надіслати заявку';
+      }
+      (form.querySelector('#email') || form.querySelector('#phone'))?.focus();
+      return;
+    }
+
     const formData = {
       name: form.querySelector('#name')?.value.trim() || '',
-      phone: form.querySelector('#phone')?.value.trim() || '',
+      phone: phoneVal,
       message: form.querySelector('#message')?.value.trim() || ''
     };
+    if (emailVal) {
+      formData.message = `Email: ${emailVal}` + (formData.message ? `\n${formData.message}` : '');
+    }
     const serviceVal = form.querySelector('#service')?.value || '';
     if (serviceVal) {
       const isEnSvc = window.location.pathname.startsWith('/en/');

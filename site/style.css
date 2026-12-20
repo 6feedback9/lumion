@@ -6990,3 +6990,7 @@ a.offer-pill:hover{color:var(--accent-fg)}
 .cx-card__body>.cx-card__desc{margin-top:0}
 .cases-grid{align-items:stretch}
 .cases-grid>.case-card{height:100%}
+.form-hint{margin:-4px 0 14px; font-size:12.5px; color:var(--t3); line-height:1.4}
+/* Дати в картках блогу приховані: schema.org datePublished лишається точною */
+.blog-card__date,.blog-card__sep,.blog-card__dot{display:none}
+.blog-card__meta{gap:0}
