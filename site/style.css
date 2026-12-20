@@ -6763,3 +6763,19 @@ html[data-theme="light"]{background:#f7f4ee}
   transform: none;
   padding: 6px 0 0;
 }
+
+/* Нові сторінки послуг: компактні відступи та картки */
+.svc-page .section{padding:56px 0}
+.svc-page .page-hero{padding-bottom:24px}
+.svc-page .section-head{margin-bottom:24px}
+.svc-page .feat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.svc-page .feat{position:relative;padding:22px 24px 22px 28px;border-radius:18px;background:var(--card);border:1px solid var(--line-strong);line-height:1.5;color:var(--text)}
+.svc-page .feat::before{content:"";position:absolute;left:0;top:22px;bottom:22px;width:3px;border-radius:3px;background:linear-gradient(180deg,var(--accent),var(--accent-2))}
+.svc-page .feat--res{font-weight:600}
+.svc-page .svc-split{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.svc-page .svc-split h2{font-size:clamp(22px,2.4vw,28px);margin:0 0 18px}
+.svc-page .svc-split .svc-row__list{padding:0}
+.svc-page .svc-pills{display:flex;flex-wrap:wrap;gap:10px;margin:0}
+.svc-page .cx-grid{margin-bottom:16px}
+@media(max-width:900px){.svc-page .feat-grid{grid-template-columns:repeat(2,1fr)}.svc-page .svc-split{grid-template-columns:1fr;gap:28px}}
+@media(max-width:560px){.svc-page .feat-grid{grid-template-columns:1fr}.svc-page .section{padding:40px 0}}
