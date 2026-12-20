@@ -6975,3 +6975,18 @@ a.offer-pill:hover{color:var(--accent-fg)}
 .blog-index-grid{align-items:stretch}
 .blog-index-grid>.blog-card{height:100%}
 .blog-hero__meta{row-gap:12px}
+.blog-hero__inner>.eyebrow{margin-top:0;margin-bottom:24px}
+.blog-hero__breadcrumbs{margin-bottom:24px}
+.blog-index-grid>.blog-card{margin:0}
+.svc-page .container>.feat-grid,.container>.platforms-grid,.container>.cases-grid{margin-top:20px}
+.blog-hero__breadcrumbs{margin-bottom:15px}
+.blog-hero__meta{row-gap:11px}
+.cx-card__body>.cx-card__desc{margin-top:8px}
+.container>.blog-cards{margin-top:48px}
+.container>.faq-list{margin-top:40px}
+.cases-grid>.case-card{margin:0}
+.cases-grid{row-gap:32px}
+.svc-page .cx-card__title{margin:0 0 8px}
+.cx-card__body>.cx-card__desc{margin-top:0}
+.cases-grid{align-items:stretch}
+.cases-grid>.case-card{height:100%}
