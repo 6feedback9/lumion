@@ -7053,3 +7053,5 @@ a.offer-pill:hover{color:var(--accent-fg)}
 .rz-leg{gap:8px}
 @media (min-width:700px){.rz-leg{gap:8px 32px}}
 .section .container>.blog-cards{margin-top:48px}
+.blog-preview .section-head{margin-bottom:32px}
+.section .container>.blog-cards{margin-top:0}
