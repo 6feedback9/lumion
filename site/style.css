@@ -7055,3 +7055,5 @@ a.offer-pill:hover{color:var(--accent-fg)}
 .section .container>.blog-cards{margin-top:48px}
 .blog-preview .section-head{margin-bottom:32px}
 .section .container>.blog-cards{margin-top:0}
+/* крихти на сторінках послуг переносяться, а не обрізаються */
+.svc-page .page-hero .eyebrow{white-space:normal;overflow-x:visible;flex-wrap:wrap;row-gap:4px;line-height:1.5}
