@@ -7,7 +7,7 @@
 /services /services.html 301
 /platforms /platforms.html 301
 /cases /cases.html 301
-/partners /partners.html 301
+/partners /contact.html 301
 /contact /contact.html 301
 /about /about.html 301
 /privacy /privacy.html 301
@@ -18,7 +18,7 @@
 /en/services /en/services.html 301
 /en/platforms /en/platforms.html 301
 /en/cases /en/cases.html 301
-/en/partners /en/partners.html 301
+/en/partners /en/contact.html 301
 /en/contact /en/contact.html 301
 /en/about /en/about.html 301
 /en/privacy /en/privacy.html 301
@@ -27,11 +27,11 @@
 /en /en/index.html 301
 
 # UA add-on pages — clean URLs without .html
-/addons /addons.html 301
+/addons /try-on.html 301
 /try-on /try-on.html 301
 
 # EN add-on pages — clean URLs without .html
-/en/addons /en/addons.html 301
+/en/addons /en/try-on.html 301
 /en/try-on /en/try-on.html 301
 
 # EN home — also cover the trailing-slash form
@@ -74,3 +74,9 @@
 /en/approach.html /en/services.html 301
 /en/support /en/services.html 301
 /en/support.html /en/services.html 301
+
+# Прибрані сторінки → 301
+/addons.html /try-on.html 301
+/en/addons.html /en/try-on.html 301
+/partners.html /contact.html 301
+/en/partners.html /en/contact.html 301
