@@ -7062,3 +7062,25 @@ a.offer-pill:hover{color:var(--accent-fg)}
 .svc-page .page-hero .section-head>p+p{margin-top:12px;font-size:15px}
 .svc-page .page-hero .section-head>.btn{margin-top:24px}
 .svc-page .page-hero .section-head{margin-bottom:0}
+
+/* акордеон послуг: закривається по повторному натисканню (фокус більше не тримає його відкритим) */
+.svc-row:hover .svc-row__list,
+.svc-row:focus-within .svc-row__list{opacity:0;transform:translateY(6px)}
+.svc-row.is-open .svc-row__list{opacity:1;transform:none}
+.svc-row:has(:focus-visible) .svc-row__list{opacity:1;transform:none}
+@media (hover:hover) and (pointer:fine){
+  .svc-row:hover .svc-row__list{opacity:1;transform:none}
+}
+
+/* ряд посилань під послугами: рівна сітка на телефоні */
+.home-services-links{display:grid;grid-template-columns:1fr;gap:8px;margin-top:24px}
+.home-services-links .card-link{justify-content:center;text-align:center;width:100%;white-space:nowrap}
+@media (min-width:480px){.home-services-links{grid-template-columns:1fr 1fr}}
+@media (min-width:700px){
+  .home-services-links{display:flex;flex-wrap:wrap;gap:10px}
+  .home-services-links .card-link{width:auto}
+}
+.blog-hero__breadcrumbs{margin-bottom:16px}
+.blog-hero__inner>.eyebrow{margin-top:0}
+.blog-hero__breadcrumbs{margin-bottom:15px}
+.blog-hero__inner>.blog-hero__meta{margin-top:1px}
