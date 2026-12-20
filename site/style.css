@@ -7050,3 +7050,6 @@ a.offer-pill:hover{color:var(--accent-fg)}
 .rz-sec.section .container>.rz-note{margin:24px 0 0}
 .rz-sec .section-head>p{margin:12px 0 0}
 .rz-sec .rz-card--wide{margin-top:24px}
+.rz-leg{gap:8px}
+@media (min-width:700px){.rz-leg{gap:8px 32px}}
+.section .container>.blog-cards{margin-top:48px}
