@@ -6783,3 +6783,23 @@ html[data-theme="light"]{background:#f7f4ee}
 .svc-page .page-hero .section-head p{margin:0 0 28px;max-width:720px}
 .svc-page .page-hero h1{margin-bottom:18px}
 .svc-page .page-hero .eyebrow{margin-bottom:18px}
+
+/* Мобільний: цінові рядки і кроки замість великих карток */
+@media (max-width:560px){
+  .hp-grid{gap:0;margin-bottom:22px;border:1px solid rgba(var(--ink),.12);border-radius:16px;overflow:hidden;background:rgba(var(--surf),.6)}
+  .hp{display:grid;grid-template-columns:1fr auto;align-items:baseline;column-gap:14px;row-gap:2px;
+      padding:14px 16px;border:0;border-radius:0;background:transparent;
+      border-bottom:1px solid rgba(var(--ink),.1)}
+  .hp:last-child{border-bottom:0}
+  .hp span{grid-column:1;grid-row:1;font-size:14.5px;color:var(--t1)}
+  .hp b{grid-column:2;grid-row:1;font-size:21px;text-align:right;white-space:nowrap}
+  .hp em{grid-column:2;grid-row:2;font-size:12.5px;text-align:right;white-space:nowrap}
+  .hs-grid{gap:0}
+  .hs{position:relative;padding:15px 0 15px 36px;border:0;border-radius:0;
+      border-top:1px solid rgba(var(--ink),.1)}
+  .hs:first-child{border-top:0;padding-top:4px}
+  .hs i{position:absolute;left:0;top:17px}
+  .hs:first-child i{top:6px}
+  .hs b{margin:0 0 3px;font-size:16.5px}
+  .hs p{font-size:13.5px;line-height:1.45}
+}
