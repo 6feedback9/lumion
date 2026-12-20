@@ -6755,3 +6755,11 @@ html[data-theme="light"]{background:#f7f4ee}
 .lm.is-js .lm__viewport.is-dragging{cursor:grabbing;user-select:none;-webkit-user-select:none}
 .lm.is-js .lm__track{animation:none}
 .lm.is-js .lm-logo{pointer-events:none}
+
+/* Списки на сторінках послуг: показуємо без наведення */
+.container > .svc-row__list,
+.support-card .svc-row__list {
+  opacity: 1;
+  transform: none;
+  padding: 6px 0 0;
+}
