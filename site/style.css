@@ -7138,3 +7138,6 @@ a.nav-drop__label--link:hover{color:var(--accent-fg)}
   .svc-hero{grid-template-columns:minmax(0,1.15fr) minmax(300px,.85fr);gap:48px;align-items:center}
   .svc-facts{padding:26px 28px}
 }
+
+/* Price card when there is no fixed figure */
+.svc-facts--quote .svc-facts__lead strong{font-size:clamp(22px,5.2vw,28px);letter-spacing:-.02em;line-height:1.2}
