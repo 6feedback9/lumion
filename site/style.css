@@ -6907,3 +6907,47 @@ html[data-theme="light"]{background:#f7f4ee}
 .svc-page .cx-card__desc{flex:1}
 .svc-page .cx-card__tags{margin-top:auto;display:flex;flex-wrap:wrap;align-items:center;gap:8px}
 .svc-page .cx-card__cta{flex:0 0 100%;text-align:right;white-space:nowrap;margin-top:2px}
+
+/* ===== Ряди «пігулок» і фінальний блок: нормальні відстані ===== */
+.svc-page .container > p:has(> .offer-pill){display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:0}
+.svc-page .offer-pill{margin:0}
+.svc-page .page-cta__box{padding:40px 32px}
+.svc-page .page-cta__box h2{margin:0 0 10px}
+.svc-page .page-cta__box p{margin:0 0 18px}
+.svc-page .svc-split:has(>div:only-child){grid-template-columns:1fr}
+@media (max-width:560px){
+  .svc-page .page-cta__box{padding:28px 20px}
+  .svc-page .container > p:has(> .offer-pill){gap:8px}
+}
+
+/* ===== ЄДИНА ШКАЛА ВІДСТУПІВ НА ВСЬОМУ САЙТІ ===== */
+.section{padding-block:56px}
+.page-cta,.hw-sec{padding-block:56px}
+@media (max-width:900px){.section,.page-cta,.hw-sec{padding-block:40px}}
+@media (max-width:560px){.section,.page-cta,.hw-sec{padding-block:32px}}
+.section-head{margin-bottom:22px}
+@media (max-width:560px){.section-head{margin-bottom:16px}}
+/* сторінки послуг — та сама шкала, без власних винятків */
+.svc-page .section,.svc-page .page-cta{padding-block:56px}
+@media (max-width:900px){.svc-page .section,.svc-page .page-cta{padding-block:40px}}
+@media (max-width:560px){.svc-page .section,.svc-page .page-cta{padding-block:32px}}
+
+/* ===== ОДИН СТИЛЬ «ПІГУЛОК» НА ВСЬОМУ САЙТІ ===== */
+.offer-pill,.case-filter,.blog-filter,.home-services-links .card-link{
+  display:inline-flex;align-items:center;gap:8px;
+  padding:11px 18px;border-radius:999px;
+  background:rgba(var(--ink),.03);
+  border:1px solid rgba(var(--ink),.12);
+  color:var(--t1);font-weight:600;font-size:14px;line-height:1.25;
+  text-decoration:none;cursor:pointer;
+  transition:border-color .2s ease,background-color .2s ease,color .2s ease}
+.offer-pill:hover,.case-filter:hover,.blog-filter:hover,.home-services-links .card-link:hover{
+  border-color:rgba(var(--ink),.3);background:rgba(var(--ink),.06);color:var(--t1)}
+a.offer-pill:hover{color:var(--accent-fg)}
+.case-filter.active,.blog-filter.active,.case-filter[aria-pressed="true"]{
+  border-color:var(--accent-fg);color:var(--accent-fg);background:rgba(var(--ink),.06)}
+.home-services-links{display:flex;flex-wrap:wrap;gap:10px}
+.home-services-links .card-link{margin-top:0}
+@media (max-width:560px){
+  .offer-pill,.case-filter,.blog-filter,.home-services-links .card-link{padding:9px 14px;font-size:13.5px}
+}
