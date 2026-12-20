@@ -7101,3 +7101,11 @@ a.offer-pill:hover{color:var(--accent-fg)}
   .svc-row--link .svc-row__tags{grid-column:3;grid-row:1;text-align:left}
   .svc-row--link .svc-row__arrow{grid-column:4}
 }
+
+/* шапка підтискається під вміст: після скорочення меню 1010px давали забагато повітря */
+@media (min-width:1101px){
+  .nav-wrap{width:fit-content;max-width:min(1010px,100%);margin-inline:auto;
+    justify-content:flex-start;gap:26px;padding:0 18px}
+  .nav-wrap>.nav-actions{margin-left:0}
+  .nav--pill{gap:22px}
+}
