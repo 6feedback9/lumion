@@ -6765,9 +6765,6 @@ html[data-theme="light"]{background:#f7f4ee}
 }
 
 /* Нові сторінки послуг: компактні відступи та картки */
-.svc-page .section{padding:56px 0}
-.svc-page .page-hero{padding-bottom:24px}
-.svc-page .section-head{margin-bottom:24px}
 .svc-page .feat-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
 .svc-page .feat{position:relative;padding:22px 24px 22px 28px;border-radius:18px;background:var(--card);border:1px solid var(--line-strong);line-height:1.5;color:var(--text)}
 .svc-page .feat::before{content:"";position:absolute;left:0;top:22px;bottom:22px;width:3px;border-radius:3px;background:linear-gradient(180deg,var(--accent),var(--accent-2))}
@@ -6779,10 +6776,6 @@ html[data-theme="light"]{background:#f7f4ee}
 .svc-page .cx-grid{margin-bottom:16px}
 @media(max-width:900px){.svc-page .feat-grid{grid-template-columns:repeat(2,1fr)}.svc-page .svc-split{grid-template-columns:1fr;gap:28px}}
 @media(max-width:560px){.svc-page .feat-grid{grid-template-columns:1fr}.svc-page .section{padding:40px 0}}
-.svc-page .page-hero{padding-top:56px;padding-bottom:0}
-.svc-page .page-hero .section-head p{margin:0 0 28px;max-width:720px}
-.svc-page .page-hero h1{margin-bottom:18px}
-.svc-page .page-hero .eyebrow{margin-bottom:18px}
 
 /* Мобільний: цінові рядки і кроки замість великих карток */
 @media (max-width:560px){
@@ -6853,3 +6846,43 @@ html[data-theme="light"]{background:#f7f4ee}
 .nav-contacts svg{width:15px;height:15px}
 @media (max-width:1700px){.nav--pill{gap:12px}}
 @media (max-width:1240px){.nav-contacts{display:none}}
+
+/* ===== Єдина система відступів на сторінках послуг ===== */
+.svc-page .section{padding-block:52px}
+.svc-page .page-hero{padding-top:44px;padding-bottom:8px}
+.svc-page .page-hero .eyebrow{margin-bottom:16px}
+.svc-page .page-hero h1{margin:0 0 16px}
+.svc-page .page-hero p{margin:0 0 16px;max-width:66ch}
+.svc-page .page-hero p+p{margin-top:14px;font-size:15px}
+.svc-page .page-hero p a{color:var(--accent-fg);text-decoration:underline;text-underline-offset:3px}
+.svc-page .page-hero .btn{margin-top:10px}
+.svc-page .section-head{margin-bottom:20px}
+.svc-page .section-head h2,.svc-page .svc-split h2{margin:0}
+.svc-page .section-head p{margin:10px 0 0;max-width:66ch}
+/* другий заголовок усередині однієї секції отримує свій відступ */
+.svc-page .section .container>h2:not(:first-child),
+.svc-page .section .container>.section-head:not(:first-child){margin-top:40px}
+/* списки й сітки: однакова відстань від заголовка */
+.svc-page .svc-row__list{padding:0;margin:0;gap:10px}
+.svc-page .feat-grid,.svc-page .support-grid,.svc-page .cases-grid,
+.svc-page .faq-list,.svc-page .timeline,.svc-page .svc-pills{margin-top:0}
+.svc-page .section .container>p{margin:0}
+.svc-page .page-cta{padding-block:56px}
+
+@media (max-width:900px){
+  .svc-page .section{padding-block:44px}
+  .svc-page .page-cta{padding-block:44px}
+  .svc-page .page-hero{padding-top:28px;padding-bottom:4px}
+  .svc-page .section-head{margin-bottom:16px}
+  .svc-page .section .container>h2:not(:first-child),
+  .svc-page .section .container>.section-head:not(:first-child){margin-top:30px}
+}
+@media (max-width:560px){
+  .svc-page .section{padding-block:34px}
+  .svc-page .page-cta{padding-block:34px}
+  .svc-page .page-hero{padding-top:22px}
+}
+.svc-page .svc-split{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.svc-page .svc-split h2{font-size:clamp(21px,2.3vw,27px);margin:0 0 16px}
+.svc-page .svc-split .svc-row__list{padding:0}
+@media(max-width:900px){.svc-page .svc-split{grid-template-columns:1fr;gap:30px}}
