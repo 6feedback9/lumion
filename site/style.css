@@ -7031,3 +7031,17 @@ a.offer-pill:hover{color:var(--accent-fg)}
   .rz-lab{font-size:11.5px}
   .rz-ax{font-size:10px}
 }
+/* частка джерел (GEO) */
+.rz-card--wide{margin-top:26px}
+.rz-share{margin-top:4px}
+.rz-pct{font-size:12.5px;font-weight:700;fill:var(--t1);text-anchor:middle;font-family:var(--font-mono)}
+.rz-pct--lead{fill:var(--btn-fg)}
+.rz-leg{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:9px}
+.rz-leg__i{display:grid;grid-template-columns:10px 1fr auto;align-items:center;gap:10px;font-size:13.5px;color:var(--t2)}
+.rz-leg__i i{width:10px;height:10px;border-radius:3px;background:rgba(var(--ink),.22)}
+.rz-leg__i b{font-family:var(--font-mono);font-size:13px;color:var(--t1);font-weight:700}
+.rz-leg__i--lead{color:var(--t1);font-weight:600}
+.rz-leg__i--lead i{background:linear-gradient(90deg,var(--accent),var(--accent-2))}
+.rz-leg__i--lead b{color:var(--accent-fg)}
+@media (min-width:700px){.rz-leg{grid-template-columns:1fr 1fr;gap:10px 32px}}
+@media (max-width:620px){.rz-pct{display:none}}
