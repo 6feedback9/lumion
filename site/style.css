@@ -7109,3 +7109,14 @@ a.offer-pill:hover{color:var(--accent-fg)}
   .nav-wrap>.nav-actions{margin-left:0}
   .nav--pill{gap:22px}
 }
+/* заголовок групи в меню, який є посиланням — виглядає як інші заголовки */
+.nav--pill .nav-drop__menu a.nav-drop__label--link,
+.mobile-drawer__nav .md-svc__cols a.nav-drop__label--link,
+a.nav-drop__label--link{
+  display:block;text-decoration:none;cursor:pointer;padding:2px 0;
+  font-size:11px;letter-spacing:.13em;text-transform:uppercase;
+  color:var(--muted);opacity:1;margin-bottom:2px;font-weight:600;
+  transition:color .18s ease}
+.nav--pill .nav-drop__menu a.nav-drop__label--link:hover,
+.mobile-drawer__nav .md-svc__cols a.nav-drop__label--link:hover,
+a.nav-drop__label--link:hover{color:var(--accent-fg)}
