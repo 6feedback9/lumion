@@ -6990,21 +6990,3 @@ a.offer-pill:hover{color:var(--accent-fg)}
 .cx-card__body>.cx-card__desc{margin-top:0}
 .cases-grid{align-items:stretch}
 .cases-grid>.case-card{height:100%}
-
-/* ===== Візуали на сторінках послуг ===== */
-.svc-hero{display:grid; grid-template-columns:1fr; gap:28px; align-items:center}
-.svc-hero__shot,.svc-shot{margin:0}
-.svc-hero__shot figcaption,.svc-shot figcaption{
-  margin-top:10px; font-size:12.5px; line-height:1.4; color:var(--t3)}
-.svc-hero__shot .cx-browser,.svc-shot .cx-browser{box-shadow:0 18px 44px rgba(0,0,0,.26)}
-.svc-split--shot{display:grid; grid-template-columns:1fr; gap:28px; align-items:start}
-.feat-grid--col{grid-template-columns:1fr !important}
-.svc-page .lm{padding-block:8px 0}
-@media (min-width:900px){
-  .svc-hero{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr); gap:48px}
-  .svc-split--shot{grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:40px}
-  .svc-hero .section-head{margin-bottom:0}
-}
-.svc-hero__shot .case-card__image,.svc-shot .case-card__image{aspect-ratio:16/11; overflow:hidden; display:block}
-.svc-hero__shot .case-card__image img,.svc-shot .case-card__image img{
-  width:100%; height:100%; object-fit:cover; object-position:top center; display:block}
