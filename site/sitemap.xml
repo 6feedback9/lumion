@@ -8,124 +8,124 @@
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://lumiwebagency.com/en/index.html</loc>
+    <loc>https://lumiwebagency.com/en/</loc>
     <lastmod>2026-08-31</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
   </url>
 
   <url>
-    <loc>https://lumiwebagency.com/services.html</loc>
+    <loc>https://lumiwebagency.com/services</loc>
     <lastmod>2026-08-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://lumiwebagency.com/en/services.html</loc>
+    <loc>https://lumiwebagency.com/en/services</loc>
     <lastmod>2026-08-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
-    <loc>https://lumiwebagency.com/cases.html</loc>
+    <loc>https://lumiwebagency.com/cases</loc>
     <lastmod>2026-09-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://lumiwebagency.com/en/cases.html</loc>
+    <loc>https://lumiwebagency.com/en/cases</loc>
     <lastmod>2026-09-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
-    <loc>https://lumiwebagency.com/platforms.html</loc>
+    <loc>https://lumiwebagency.com/platforms</loc>
     <lastmod>2026-08-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://lumiwebagency.com/en/platforms.html</loc>
+    <loc>https://lumiwebagency.com/en/platforms</loc>
     <lastmod>2026-08-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://lumiwebagency.com/try-on.html</loc>
+    <loc>https://lumiwebagency.com/try-on</loc>
     <lastmod>2026-09-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://lumiwebagency.com/en/try-on.html</loc>
+    <loc>https://lumiwebagency.com/en/try-on</loc>
     <lastmod>2026-09-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
 
   <url>
-    <loc>https://lumiwebagency.com/contact.html</loc>
+    <loc>https://lumiwebagency.com/contact</loc>
     <lastmod>2026-08-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://lumiwebagency.com/en/contact.html</loc>
+    <loc>https://lumiwebagency.com/en/contact</loc>
     <lastmod>2026-08-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
 
   <url>
-    <loc>https://lumiwebagency.com/about.html</loc>
+    <loc>https://lumiwebagency.com/about</loc>
     <lastmod>2026-08-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://lumiwebagency.com/en/about.html</loc>
+    <loc>https://lumiwebagency.com/en/about</loc>
     <lastmod>2026-08-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
 
   <url>
-    <loc>https://lumiwebagency.com/privacy.html</loc>
+    <loc>https://lumiwebagency.com/privacy</loc>
     <lastmod>2026-09-09</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://lumiwebagency.com/en/privacy.html</loc>
-    <lastmod>2026-09-09</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-
-  <url>
-    <loc>https://lumiwebagency.com/terms.html</loc>
-    <lastmod>2026-09-09</lastmod>
-    <changefreq>yearly</changefreq>
-    <priority>0.3</priority>
-  </url>
-  <url>
-    <loc>https://lumiwebagency.com/en/terms.html</loc>
+    <loc>https://lumiwebagency.com/en/privacy</loc>
     <lastmod>2026-09-09</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
 
   <url>
-    <loc>https://lumiwebagency.com/cookies.html</loc>
+    <loc>https://lumiwebagency.com/terms</loc>
     <lastmod>2026-09-09</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
   </url>
   <url>
-    <loc>https://lumiwebagency.com/en/cookies.html</loc>
+    <loc>https://lumiwebagency.com/en/terms</loc>
+    <lastmod>2026-09-09</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+
+  <url>
+    <loc>https://lumiwebagency.com/cookies</loc>
+    <lastmod>2026-09-09</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+  </url>
+  <url>
+    <loc>https://lumiwebagency.com/en/cookies</loc>
     <lastmod>2026-09-09</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.3</priority>
@@ -146,399 +146,399 @@
   </url>
 
   <url>
-    <loc>https://lumiwebagency.com/blog/sayt-dlya-restoranu-pid-klyuch-2026.html</loc>
+    <loc>https://lumiwebagency.com/blog/sayt-dlya-restoranu-pid-klyuch-2026</loc>
     <lastmod>2026-05-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
-    <loc>https://lumiwebagency.com/blog/shopify-vs-horoshop-vs-weblium-2026.html</loc>
+    <loc>https://lumiwebagency.com/blog/shopify-vs-horoshop-vs-weblium-2026</loc>
     <lastmod>2026-05-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
-    <loc>https://lumiwebagency.com/blog/chomu-sayt-ne-prynosyt-zayavok-2026.html</loc>
+    <loc>https://lumiwebagency.com/blog/chomu-sayt-ne-prynosyt-zayavok-2026</loc>
     <lastmod>2026-05-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
-    <loc>https://lumiwebagency.com/blog/skilky-koshtuye-sayt-2026.html</loc>
+    <loc>https://lumiwebagency.com/blog/skilky-koshtuye-sayt-2026</loc>
     <lastmod>2026-05-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
-    <loc>https://lumiwebagency.com/en/blog/restaurant-website-2026.html</loc>
+    <loc>https://lumiwebagency.com/en/blog/restaurant-website-2026</loc>
     <lastmod>2026-05-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
-    <loc>https://lumiwebagency.com/en/blog/shopify-vs-horoshop-vs-weblium-2026.html</loc>
+    <loc>https://lumiwebagency.com/en/blog/shopify-vs-horoshop-vs-weblium-2026</loc>
     <lastmod>2026-05-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
-    <loc>https://lumiwebagency.com/en/blog/why-website-not-converting-2026.html</loc>
+    <loc>https://lumiwebagency.com/en/blog/why-website-not-converting-2026</loc>
     <lastmod>2026-05-10</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
-    <loc>https://lumiwebagency.com/en/blog/website-cost-2026.html</loc>
+    <loc>https://lumiwebagency.com/en/blog/website-cost-2026</loc>
     <lastmod>2026-05-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
-    <loc>https://lumiwebagency.com/blog/geo-optymizatsiya-2026.html</loc>
+    <loc>https://lumiwebagency.com/blog/geo-optymizatsiya-2026</loc>
     <lastmod>2026-05-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
-    <loc>https://lumiwebagency.com/en/blog/geo-optimization-2026.html</loc>
+    <loc>https://lumiwebagency.com/en/blog/geo-optimization-2026</loc>
     <lastmod>2026-05-05</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
-    <loc>https://lumiwebagency.com/blog/seo-dlya-maloho-biznesu-2026.html</loc>
+    <loc>https://lumiwebagency.com/blog/seo-dlya-maloho-biznesu-2026</loc>
     <lastmod>2026-08-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
-    <loc>https://lumiwebagency.com/en/blog/seo-for-small-business-2026.html</loc>
+    <loc>https://lumiwebagency.com/en/blog/seo-for-small-business-2026</loc>
     <lastmod>2026-08-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
-    <loc>https://lumiwebagency.com/blog/yak-pereviryty-seo-sayta-2026.html</loc>
+    <loc>https://lumiwebagency.com/blog/yak-pereviryty-seo-sayta-2026</loc>
     <lastmod>2026-08-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
-    <loc>https://lumiwebagency.com/en/blog/how-to-check-seo-2026.html</loc>
+    <loc>https://lumiwebagency.com/en/blog/how-to-check-seo-2026</loc>
     <lastmod>2026-08-31</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
 
   <url>
-    <loc>https://lumiwebagency.com/blog/telegram-boty-dlya-biznesu-2026.html</loc>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://lumiwebagency.com/blog/telegram-boty-dlya-biznesu-2026.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lumiwebagency.com/en/blog/telegram-bots-for-business-2026.html"/>
+    <loc>https://lumiwebagency.com/blog/telegram-boty-dlya-biznesu-2026</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://lumiwebagency.com/blog/telegram-boty-dlya-biznesu-2026"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lumiwebagency.com/en/blog/telegram-bots-for-business-2026"/>
     <lastmod>2026-08-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://lumiwebagency.com/en/blog/telegram-bots-for-business-2026.html</loc>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://lumiwebagency.com/blog/telegram-boty-dlya-biznesu-2026.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lumiwebagency.com/en/blog/telegram-bots-for-business-2026.html"/>
+    <loc>https://lumiwebagency.com/en/blog/telegram-bots-for-business-2026</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://lumiwebagency.com/blog/telegram-boty-dlya-biznesu-2026"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lumiwebagency.com/en/blog/telegram-bots-for-business-2026"/>
     <lastmod>2026-08-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://lumiwebagency.com/blog/trendy-veb-dyzaynu-2026.html</loc>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://lumiwebagency.com/blog/trendy-veb-dyzaynu-2026.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lumiwebagency.com/en/blog/web-design-trends-2026.html"/>
+    <loc>https://lumiwebagency.com/blog/trendy-veb-dyzaynu-2026</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://lumiwebagency.com/blog/trendy-veb-dyzaynu-2026"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lumiwebagency.com/en/blog/web-design-trends-2026"/>
     <lastmod>2026-08-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://lumiwebagency.com/en/blog/web-design-trends-2026.html</loc>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://lumiwebagency.com/blog/trendy-veb-dyzaynu-2026.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lumiwebagency.com/en/blog/web-design-trends-2026.html"/>
+    <loc>https://lumiwebagency.com/en/blog/web-design-trends-2026</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://lumiwebagency.com/blog/trendy-veb-dyzaynu-2026"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lumiwebagency.com/en/blog/web-design-trends-2026"/>
     <lastmod>2026-08-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://lumiwebagency.com/blog/ai-ta-neyromerezhі-u-veb-rozrobci-2026.html</loc>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://lumiwebagency.com/blog/ai-ta-neyromerezhі-u-veb-rozrobci-2026.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lumiwebagency.com/en/blog/ai-in-web-development-2026.html"/>
+    <loc>https://lumiwebagency.com/blog/ai-ta-neyromerezhi-u-veb-rozrobci-2026</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://lumiwebagency.com/blog/ai-ta-neyromerezhi-u-veb-rozrobci-2026"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lumiwebagency.com/en/blog/ai-in-web-development-2026"/>
     <lastmod>2026-09-09</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://lumiwebagency.com/en/blog/ai-in-web-development-2026.html</loc>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://lumiwebagency.com/blog/ai-ta-neyromerezhі-u-veb-rozrobci-2026.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lumiwebagency.com/en/blog/ai-in-web-development-2026.html"/>
+    <loc>https://lumiwebagency.com/en/blog/ai-in-web-development-2026</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://lumiwebagency.com/blog/ai-ta-neyromerezhi-u-veb-rozrobci-2026"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lumiwebagency.com/en/blog/ai-in-web-development-2026"/>
     <lastmod>2026-08-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://lumiwebagency.com/blog/yak-potrapyty-v-google-discover-2026.html</loc>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://lumiwebagency.com/blog/yak-potrapyty-v-google-discover-2026.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lumiwebagency.com/en/blog/how-to-get-into-google-discover-2026.html"/>
+    <loc>https://lumiwebagency.com/blog/yak-potrapyty-v-google-discover-2026</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://lumiwebagency.com/blog/yak-potrapyty-v-google-discover-2026"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lumiwebagency.com/en/blog/how-to-get-into-google-discover-2026"/>
     <lastmod>2026-08-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://lumiwebagency.com/en/blog/how-to-get-into-google-discover-2026.html</loc>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://lumiwebagency.com/blog/yak-potrapyty-v-google-discover-2026.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lumiwebagency.com/en/blog/how-to-get-into-google-discover-2026.html"/>
+    <loc>https://lumiwebagency.com/en/blog/how-to-get-into-google-discover-2026</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://lumiwebagency.com/blog/yak-potrapyty-v-google-discover-2026"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lumiwebagency.com/en/blog/how-to-get-into-google-discover-2026"/>
     <lastmod>2026-08-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
-    <loc>https://lumiwebagency.com/blog/skilky-koshtuye-internet-magazyn-2026.html</loc>
+    <loc>https://lumiwebagency.com/blog/skilky-koshtuye-internet-magazyn-2026</loc>
     <lastmod>2026-11-04</lastmod>
   </url>
   <url>
-    <loc>https://lumiwebagency.com/blog/skilky-koshtuye-sayt-vizytka-landing-2026.html</loc>
+    <loc>https://lumiwebagency.com/blog/skilky-koshtuye-sayt-vizytka-landing-2026</loc>
     <lastmod>2026-11-04</lastmod>
   </url>
   <url>
-    <loc>https://lumiwebagency.com/blog/skilky-koshtuye-seo-prosuvannya-2026.html</loc>
+    <loc>https://lumiwebagency.com/blog/skilky-koshtuye-seo-prosuvannya-2026</loc>
     <lastmod>2026-11-04</lastmod>
   </url>
   <url>
-    <loc>https://lumiwebagency.com/blog/chomu-google-ne-indeksuye-storinky-2026.html</loc>
+    <loc>https://lumiwebagency.com/blog/chomu-google-ne-indeksuye-storinky-2026</loc>
     <lastmod>2026-11-04</lastmod>
   </url>
   <url>
-    <loc>https://lumiwebagency.com/blog/chy-potriben-sayt-yakshcho-ye-instagram-2026.html</loc>
+    <loc>https://lumiwebagency.com/blog/chy-potriben-sayt-yakshcho-ye-instagram-2026</loc>
     <lastmod>2026-11-04</lastmod>
   </url>
   <url>
-    <loc>https://lumiwebagency.com/blog/sayt-dlya-prodazhiv-u-chekhiyi-polshchi-2026.html</loc>
+    <loc>https://lumiwebagency.com/blog/sayt-dlya-prodazhiv-u-chekhiyi-polshchi-2026</loc>
     <lastmod>2026-11-04</lastmod>
   </url>
   <url>
-    <loc>https://lumiwebagency.com/blog/shvydkist-saytu-core-web-vitals-2026.html</loc>
+    <loc>https://lumiwebagency.com/blog/shvydkist-saytu-core-web-vitals-2026</loc>
     <lastmod>2026-11-04</lastmod>
   </url>
   <url>
-    <loc>https://lumiwebagency.com/en/blog/why-google-not-indexing-pages-2026.html</loc>
+    <loc>https://lumiwebagency.com/en/blog/why-google-not-indexing-pages-2026</loc>
     <lastmod>2026-11-04</lastmod>
   </url>
   <url>
-    <loc>https://lumiwebagency.com/en/blog/do-you-need-a-website-if-you-have-instagram-2026.html</loc>
+    <loc>https://lumiwebagency.com/en/blog/do-you-need-a-website-if-you-have-instagram-2026</loc>
     <lastmod>2026-11-04</lastmod>
   </url>
   <url>
-    <loc>https://lumiwebagency.com/en/blog/website-for-selling-in-czechia-poland-2026.html</loc>
+    <loc>https://lumiwebagency.com/en/blog/website-for-selling-in-czechia-poland-2026</loc>
     <lastmod>2026-11-04</lastmod>
   </url>
   <url>
-    <loc>https://lumiwebagency.com/en/blog/website-speed-core-web-vitals-2026.html</loc>
+    <loc>https://lumiwebagency.com/en/blog/website-speed-core-web-vitals-2026</loc>
     <lastmod>2026-11-04</lastmod>
   </url>
   <url>
-    <loc>https://lumiwebagency.com/en/blog/how-much-does-an-online-store-cost-2026.html</loc>
+    <loc>https://lumiwebagency.com/en/blog/how-much-does-an-online-store-cost-2026</loc>
     <lastmod>2026-11-04</lastmod>
   </url>
   <url>
-    <loc>https://lumiwebagency.com/en/blog/landing-page-vs-business-website-cost-2026.html</loc>
+    <loc>https://lumiwebagency.com/en/blog/landing-page-vs-business-website-cost-2026</loc>
     <lastmod>2026-11-04</lastmod>
   </url>
   <url>
-    <loc>https://lumiwebagency.com/services/website-development.html</loc>
+    <loc>https://lumiwebagency.com/services/website-development</loc>
     <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://lumiwebagency.com/services/website-development.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lumiwebagency.com/en/services/website-development.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://lumiwebagency.com/services/website-development"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lumiwebagency.com/en/services/website-development"/>
   </url>
   <url>
-    <loc>https://lumiwebagency.com/en/services/website-development.html</loc>
+    <loc>https://lumiwebagency.com/en/services/website-development</loc>
     <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://lumiwebagency.com/services/website-development.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lumiwebagency.com/en/services/website-development.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://lumiwebagency.com/services/website-development"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lumiwebagency.com/en/services/website-development"/>
   </url>
   <url>
-    <loc>https://lumiwebagency.com/services/online-store.html</loc>
+    <loc>https://lumiwebagency.com/services/online-store</loc>
     <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://lumiwebagency.com/services/online-store.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lumiwebagency.com/en/services/online-store.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://lumiwebagency.com/services/online-store"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lumiwebagency.com/en/services/online-store"/>
   </url>
   <url>
-    <loc>https://lumiwebagency.com/en/services/online-store.html</loc>
+    <loc>https://lumiwebagency.com/en/services/online-store</loc>
     <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://lumiwebagency.com/services/online-store.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lumiwebagency.com/en/services/online-store.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://lumiwebagency.com/services/online-store"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lumiwebagency.com/en/services/online-store"/>
   </url>
   <url>
-    <loc>https://lumiwebagency.com/services/seo.html</loc>
+    <loc>https://lumiwebagency.com/services/seo</loc>
     <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://lumiwebagency.com/services/seo.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lumiwebagency.com/en/services/seo.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://lumiwebagency.com/services/seo"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lumiwebagency.com/en/services/seo"/>
   </url>
   <url>
-    <loc>https://lumiwebagency.com/en/services/seo.html</loc>
+    <loc>https://lumiwebagency.com/en/services/seo</loc>
     <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://lumiwebagency.com/services/seo.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lumiwebagency.com/en/services/seo.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://lumiwebagency.com/services/seo"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lumiwebagency.com/en/services/seo"/>
   </url>
   <url>
-    <loc>https://lumiwebagency.com/services/geo.html</loc>
+    <loc>https://lumiwebagency.com/services/geo</loc>
     <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://lumiwebagency.com/services/geo.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lumiwebagency.com/en/services/geo.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://lumiwebagency.com/services/geo"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lumiwebagency.com/en/services/geo"/>
   </url>
   <url>
-    <loc>https://lumiwebagency.com/en/services/geo.html</loc>
+    <loc>https://lumiwebagency.com/en/services/geo</loc>
     <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://lumiwebagency.com/services/geo.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lumiwebagency.com/en/services/geo.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://lumiwebagency.com/services/geo"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lumiwebagency.com/en/services/geo"/>
   </url>
   <url>
-    <loc>https://lumiwebagency.com/services/redesign.html</loc>
+    <loc>https://lumiwebagency.com/services/redesign</loc>
     <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://lumiwebagency.com/services/redesign.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lumiwebagency.com/en/services/redesign.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://lumiwebagency.com/services/redesign"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lumiwebagency.com/en/services/redesign"/>
   </url>
   <url>
-    <loc>https://lumiwebagency.com/en/services/redesign.html</loc>
+    <loc>https://lumiwebagency.com/en/services/redesign</loc>
     <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://lumiwebagency.com/services/redesign.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lumiwebagency.com/en/services/redesign.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://lumiwebagency.com/services/redesign"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lumiwebagency.com/en/services/redesign"/>
   </url>
   <url>
-    <loc>https://lumiwebagency.com/services/crm.html</loc>
+    <loc>https://lumiwebagency.com/services/crm</loc>
     <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://lumiwebagency.com/services/crm.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lumiwebagency.com/en/services/crm.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://lumiwebagency.com/services/crm"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lumiwebagency.com/en/services/crm"/>
   </url>
   <url>
-    <loc>https://lumiwebagency.com/en/services/crm.html</loc>
+    <loc>https://lumiwebagency.com/en/services/crm</loc>
     <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://lumiwebagency.com/services/crm.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lumiwebagency.com/en/services/crm.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://lumiwebagency.com/services/crm"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lumiwebagency.com/en/services/crm"/>
   </url>
   <url>
-    <loc>https://lumiwebagency.com/services/chatbots.html</loc>
+    <loc>https://lumiwebagency.com/services/chatbots</loc>
     <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://lumiwebagency.com/services/chatbots.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lumiwebagency.com/en/services/chatbots.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://lumiwebagency.com/services/chatbots"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lumiwebagency.com/en/services/chatbots"/>
   </url>
   <url>
-    <loc>https://lumiwebagency.com/en/services/chatbots.html</loc>
+    <loc>https://lumiwebagency.com/en/services/chatbots</loc>
     <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://lumiwebagency.com/services/chatbots.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lumiwebagency.com/en/services/chatbots.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://lumiwebagency.com/services/chatbots"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lumiwebagency.com/en/services/chatbots"/>
   </url>
   <url>
-    <loc>https://lumiwebagency.com/services/landing.html</loc>
+    <loc>https://lumiwebagency.com/services/landing</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://lumiwebagency.com/services/corporate-website.html</loc>
+    <loc>https://lumiwebagency.com/services/corporate-website</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://lumiwebagency.com/services/business-card-website.html</loc>
+    <loc>https://lumiwebagency.com/services/business-card-website</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://lumiwebagency.com/services/website-support.html</loc>
+    <loc>https://lumiwebagency.com/services/website-support</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://lumiwebagency.com/services/website-migration.html</loc>
+    <loc>https://lumiwebagency.com/services/website-migration</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://lumiwebagency.com/en/services/landing.html</loc>
-    <lastmod>2026-12-20</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://lumiwebagency.com/services/landing.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lumiwebagency.com/en/services/landing.html"/>
-  </url>
-  <url>
-    <loc>https://lumiwebagency.com/en/services/corporate-website.html</loc>
+    <loc>https://lumiwebagency.com/en/services/landing</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://lumiwebagency.com/services/landing.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lumiwebagency.com/en/services/corporate-website.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://lumiwebagency.com/services/landing"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lumiwebagency.com/en/services/landing"/>
   </url>
   <url>
-    <loc>https://lumiwebagency.com/en/services/business-card-website.html</loc>
+    <loc>https://lumiwebagency.com/en/services/corporate-website</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://lumiwebagency.com/services/business-card-website.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lumiwebagency.com/en/services/business-card-website.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://lumiwebagency.com/services/landing"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lumiwebagency.com/en/services/corporate-website"/>
   </url>
   <url>
-    <loc>https://lumiwebagency.com/en/services/website-support.html</loc>
+    <loc>https://lumiwebagency.com/en/services/business-card-website</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://lumiwebagency.com/services/website-support.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lumiwebagency.com/en/services/website-support.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://lumiwebagency.com/services/business-card-website"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lumiwebagency.com/en/services/business-card-website"/>
   </url>
   <url>
-    <loc>https://lumiwebagency.com/en/services/website-migration.html</loc>
+    <loc>https://lumiwebagency.com/en/services/website-support</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-    <xhtml:link rel="alternate" hreflang="uk" href="https://lumiwebagency.com/services/website-migration.html"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://lumiwebagency.com/en/services/website-migration.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://lumiwebagency.com/services/website-support"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lumiwebagency.com/en/services/website-support"/>
+  </url>
+  <url>
+    <loc>https://lumiwebagency.com/en/services/website-migration</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://lumiwebagency.com/services/website-migration"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lumiwebagency.com/en/services/website-migration"/>
   </url>
 </urlset>

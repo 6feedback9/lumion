@@ -3,35 +3,35 @@
 > Lúmi Web Agency (lumiwebagency.com) is a web development agency based in Odesa, Ukraine. We build turnkey websites and online stores (Shopify, WordPress, Weblium, Horoshop, OpenCart and custom code), and provide SEO, GEO (generative engine optimization), CRM integrations, payment integrations and branding. Clients in Ukraine, Czech Republic, Poland, Austria and Bulgaria. Site languages: Ukrainian and English.
 
 ## Services
-- [Website development](https://lumiwebagency.com/services/website-development.html): landing pages from 500 EUR, multi-page sites from 700 EUR, from 7 days
-- [Online stores](https://lumiwebagency.com/services/online-store.html): Shopify, Horoshop, OpenCart; WayForPay, Monobank, LiqPay, Stripe
-- [SEO](https://lumiwebagency.com/services/seo.html): audits, semantics, technical SEO, ongoing promotion
-- [GEO / AI search optimization](https://lumiwebagency.com/services/geo.html): getting into ChatGPT, Gemini and Google AI Overviews answers
-- [CRM integrations](https://lumiwebagency.com/services/crm.html)
-- [Redesign](https://lumiwebagency.com/services/redesign.html)
-- [Website migration](https://lumiwebagency.com/services/website-migration.html)
-- [Landing page](https://lumiwebagency.com/services/landing.html
-- Корпоративний сайт: https://lumiwebagency.com/services/corporate-website.html)
-- [Business card website](https://lumiwebagency.com/services/business-card-website.html)
-- [Website support](https://lumiwebagency.com/services/website-support.html)
-- [Chatbots](https://lumiwebagency.com/services/chatbots.html)
+- [Website development](https://lumiwebagency.com/services/website-development): landing pages from 500 EUR, multi-page sites from 700 EUR, from 7 days
+- [Online stores](https://lumiwebagency.com/services/online-store): Shopify, Horoshop, OpenCart; WayForPay, Monobank, LiqPay, Stripe
+- [SEO](https://lumiwebagency.com/services/seo): audits, semantics, technical SEO, ongoing promotion
+- [GEO / AI search optimization](https://lumiwebagency.com/services/geo): getting into ChatGPT, Gemini and Google AI Overviews answers
+- [CRM integrations](https://lumiwebagency.com/services/crm)
+- [Redesign](https://lumiwebagency.com/services/redesign)
+- [Website migration](https://lumiwebagency.com/services/website-migration)
+- [Landing page](https://lumiwebagency.com/services/landing
+- Корпоративний сайт: https://lumiwebagency.com/services/corporate-website)
+- [Business card website](https://lumiwebagency.com/services/business-card-website)
+- [Website support](https://lumiwebagency.com/services/website-support)
+- [Chatbots](https://lumiwebagency.com/services/chatbots)
 
 ## Proof and portfolio
-- [Cases](https://lumiwebagency.com/cases.html)
+- [Cases](https://lumiwebagency.com/cases)
 - [Behance portfolio](https://www.behance.net/lumiagency)
 - [LinkedIn](https://www.linkedin.com/in/mariia-yeromina-27a9a8429)
 - [Instagram](https://www.instagram.com/lumi.webagency/)
 
 ## Guides (English)
-- [Website cost 2026](https://lumiwebagency.com/en/blog/website-cost-2026.html)
-- [Online store cost 2026](https://lumiwebagency.com/en/blog/how-much-does-an-online-store-cost-2026.html)
-- [Shopify vs Horoshop vs Weblium](https://lumiwebagency.com/en/blog/shopify-vs-horoshop-vs-weblium-2026.html)
-- [GEO optimization 2026](https://lumiwebagency.com/en/blog/geo-optimization-2026.html)
-- [How to check your site's SEO](https://lumiwebagency.com/en/blog/how-to-check-seo-2026.html)
-- [Website for selling in Czechia and Poland](https://lumiwebagency.com/en/blog/website-for-selling-in-czechia-poland-2026.html)
+- [Website cost 2026](https://lumiwebagency.com/en/blog/website-cost-2026)
+- [Online store cost 2026](https://lumiwebagency.com/en/blog/how-much-does-an-online-store-cost-2026)
+- [Shopify vs Horoshop vs Weblium](https://lumiwebagency.com/en/blog/shopify-vs-horoshop-vs-weblium-2026)
+- [GEO optimization 2026](https://lumiwebagency.com/en/blog/geo-optimization-2026)
+- [How to check your site's SEO](https://lumiwebagency.com/en/blog/how-to-check-seo-2026)
+- [Website for selling in Czechia and Poland](https://lumiwebagency.com/en/blog/website-for-selling-in-czechia-poland-2026)
 
 ## Contact
-- [Contact page](https://lumiwebagency.com/contact.html)
+- [Contact page](https://lumiwebagency.com/contact)
 - Telegram: https://t.me/lumiwebagency
 - Email: agencytakeiteasy@gmail.com
 - Founders: Mariia Yeromina and Anastasiia Hrebeniuk
