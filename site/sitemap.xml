@@ -497,4 +497,22 @@
     <xhtml:link rel="alternate" hreflang="uk" href="https://lumiwebagency.com/services/chatbots.html"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://lumiwebagency.com/en/services/chatbots.html"/>
   </url>
+  <url>
+    <loc>https://lumiwebagency.com/services/landing.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://lumiwebagency.com/services/business-card-website.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://lumiwebagency.com/services/website-support.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
 </urlset>
