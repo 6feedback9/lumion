@@ -6846,3 +6846,10 @@ html[data-theme="light"]{background:#f7f4ee}
 .mobile-drawer__nav .md-svc__cols a:hover,.mobile-drawer__nav .md-svc__cols a:active{opacity:1;color:var(--accent-fg)}
 .md-svc__cols{padding-left:12px}
 .md-svc__group{gap:2px}
+/* шапка: кнопка не переноситься, контакти компактніші */
+.nav-cta,.nav-actions .btn{white-space:nowrap;flex:0 0 auto}
+.nav-contacts{gap:8px;margin-right:2px}
+.nav-contacts a{width:30px;height:30px}
+.nav-contacts svg{width:15px;height:15px}
+@media (max-width:1700px){.nav--pill{gap:12px}}
+@media (max-width:1240px){.nav-contacts{display:none}}
