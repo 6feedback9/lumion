@@ -521,4 +521,36 @@
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
+  <url>
+    <loc>https://lumiwebagency.com/en/services/landing.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://lumiwebagency.com/services/landing.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lumiwebagency.com/en/services/landing.html"/>
+  </url>
+  <url>
+    <loc>https://lumiwebagency.com/en/services/business-card-website.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://lumiwebagency.com/services/business-card-website.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lumiwebagency.com/en/services/business-card-website.html"/>
+  </url>
+  <url>
+    <loc>https://lumiwebagency.com/en/services/website-support.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://lumiwebagency.com/services/website-support.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lumiwebagency.com/en/services/website-support.html"/>
+  </url>
+  <url>
+    <loc>https://lumiwebagency.com/en/services/website-migration.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://lumiwebagency.com/services/website-migration.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://lumiwebagency.com/en/services/website-migration.html"/>
+  </url>
 </urlset>
