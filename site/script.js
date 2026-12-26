@@ -96,6 +96,19 @@ const counterObserver = new IntersectionObserver((entries) => {
 counters.forEach(counter => counterObserver.observe(counter));
 
 // form
+// --- Anti-spam shared by both forms -------------------------------------
+const PAGE_OPENED_AT = Date.now();
+// A phone in russia (+7) or belarus (+375) — we don't work with them.
+function isBlockedPhone(value) {
+  const d = (value || '').replace(/[^0-9]/g, '');
+  return /^(7|375)/.test(d) && d.length >= 10;
+}
+// Bots fill every field, including one placed off-screen, and submit at once.
+function looksAutomated(trapValue) {
+  return !!(trapValue || '').trim() || (Date.now() - PAGE_OPENED_AT < 3000);
+}
+// ------------------------------------------------------------------------
+
 const form = document.getElementById('contactForm');
 const formSuccess = document.getElementById('formSuccess');
 
@@ -119,6 +132,38 @@ if (form) {
     const isEn = window.location.pathname.startsWith('/en/');
     const emailVal = form.querySelector('#email')?.value.trim() || '';
     const phoneVal = form.querySelector('#phone')?.value.trim() || '';
+
+    const resetButton = () => {
+      if (submitButton) {
+        submitButton.disabled = false;
+        submitButton.textContent = isEn ? 'Send request' : 'Надіслати заявку';
+      }
+    };
+    const showNote = (text) => {
+      if (formSuccess) {
+        formSuccess.textContent = text;
+        formSuccess.classList.add('is-visible');
+      }
+    };
+
+    // Bots fill every field, including the off-screen one, and submit instantly.
+    // Both cases look like success to them and are never sent.
+    if (looksAutomated(form.querySelector('#company_site')?.value)) {
+      showNote(isEn ? 'Thank you! Your request has been sent successfully.' : 'Дякуємо! Заявку успішно надіслано.');
+      form.reset();
+      resetButton();
+      return;
+    }
+
+    // We do not work with russia or belarus.
+    if (isBlockedPhone(phoneVal)) {
+      showNote(isEn
+        ? 'Sorry, we do not work with clients from russia or belarus.'
+        : 'На жаль, ми не працюємо з клієнтами з росії та білорусі.');
+      resetButton();
+      form.querySelector('#phone')?.focus();
+      return;
+    }
 
     if (!phoneVal && !emailVal) {
       if (formSuccess) {
@@ -777,7 +822,9 @@ if (document.readyState === 'loading') {
     success: 'Thank you! We will contact you shortly.',
     error: 'An error occurred. Please try again.',
     close: 'Close',
-    sourceLabel: 'Source: popup "Free consultation"'
+    sourceLabel: 'Source: popup "Free consultation"',
+    trap: 'Leave this field empty',
+    blocked: 'Sorry, we do not work with clients from russia or belarus.'
   } : {
     trigger: 'Безкоштовна консультація',
     eyebrow: 'Lúmi Web Agency',
@@ -798,7 +845,9 @@ if (document.readyState === 'loading') {
     success: 'Дякуємо! Ми зв’яжемось з вами найближчим часом.',
     error: 'Сталася помилка. Спробуйте ще раз.',
     close: 'Закрити',
-    sourceLabel: 'Джерело: попап «Безкоштовна консультація»'
+    sourceLabel: 'Джерело: попап «Безкоштовна консультація»',
+    trap: 'Не заповнюйте це поле',
+    blocked: 'На жаль, ми не працюємо з клієнтами з росії та білорусі.'
   };
 
   document.body.insertAdjacentHTML('beforeend', `
@@ -835,6 +884,10 @@ if (document.readyState === 'loading') {
           <div class="form-row">
             <label for="consultMessage">${copy.message}</label>
             <textarea id="consultMessage" name="message" rows="3" placeholder="${copy.message}"></textarea>
+          </div>
+          <div class="hp-field" aria-hidden="true">
+            <label for="consultSite">${copy.trap}</label>
+            <input id="consultSite" name="company_site" type="text" tabindex="-1" autocomplete="off" />
           </div>
           <button type="submit" class="btn btn--primary btn--full" id="consultSubmit">${copy.submit}</button>
           <p class="form-success" id="consultSuccess"></p>
@@ -900,6 +953,25 @@ if (document.readyState === 'loading') {
     const svc = modalForm.querySelector('#consultService')?.value || '';
     const svcLine = svc ? `${copy.serviceKey}: ${svc}\n` : '';
     const message = svcLine + (rawMessage ? `${copy.sourceLabel}\n${rawMessage}` : copy.sourceLabel);
+
+    const finish = () => {
+      submitBtn.disabled = false;
+      submitBtn.textContent = copy.submit;
+    };
+    if (looksAutomated(modalForm.querySelector('#consultSite')?.value)) {
+      successEl.textContent = copy.success;
+      successEl.classList.add('is-visible');
+      modalForm.reset();
+      finish();
+      return;
+    }
+    if (isBlockedPhone(phone)) {
+      successEl.textContent = copy.blocked;
+      successEl.classList.add('is-visible');
+      finish();
+      modalForm.querySelector('#consultPhone')?.focus();
+      return;
+    }
 
     try {
       const payload = new URLSearchParams();

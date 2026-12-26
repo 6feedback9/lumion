@@ -7141,3 +7141,6 @@ a.nav-drop__label--link:hover{color:var(--accent-fg)}
 
 /* Price card when there is no fixed figure */
 .svc-facts--quote .svc-facts__lead strong{font-size:clamp(22px,5.2vw,28px);letter-spacing:-.02em;line-height:1.2}
+
+/* Honeypot: off-screen, not display:none — bots skip hidden fields but fill this one */
+.hp-field{position:absolute!important;left:-9999px!important;top:auto!important;width:1px!important;height:1px!important;overflow:hidden!important}
