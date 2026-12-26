@@ -2964,6 +2964,60 @@ h2 {
   color: var(--muted);
   line-height: 1.5;
 }
+.article-body .data-table-wrap {
+  position: relative;
+  margin: 28px 0 36px;
+  overflow-x: auto;
+  border: 1px solid var(--line-strong);
+  border-radius: 16px;
+  background: var(--card);
+}
+.article-body table.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+  min-width: 520px;
+}
+.article-body table.data-table caption {
+  caption-side: top;
+  text-align: left;
+  padding: 18px 20px 0;
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--accent-fg);
+  font-weight: 700;
+}
+.article-body table.data-table th,
+.article-body table.data-table td {
+  padding: 14px 20px;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid rgba(var(--ink),0.1);
+  line-height: 1.5;
+}
+.article-body table.data-table thead th {
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  font-weight: 700;
+  white-space: nowrap;
+}
+.article-body table.data-table tbody th {
+  font-weight: 700;
+  color: var(--text);
+  white-space: nowrap;
+}
+.article-body table.data-table td.num {
+  font-weight: 700;
+  color: var(--text);
+  white-space: nowrap;
+}
+.article-body table.data-table tbody tr:last-child th,
+.article-body table.data-table tbody tr:last-child td {
+  border-bottom: 0;
+}
 .article-body .faq-item {
   padding: 22px 0;
   border-bottom: 1px solid rgba(var(--ink),0.1);
@@ -3211,6 +3265,54 @@ h2 {
   }
 .article-body .price-card {
     padding: 20px 18px;
+  }
+.article-body table.data-table {
+    font-size: 14px;
+  }
+.article-body table.data-table th,
+  .article-body table.data-table td {
+    padding: 12px 14px;
+  }
+.article-body table.data-table caption {
+    padding: 14px 14px 0;
+  }
+.article-body table.data-table {
+    min-width: 0;
+  }
+.article-body table.data-table .cmt {
+    display: none;
+  }
+.article-body table.data-table th,
+  .article-body table.data-table td {
+    padding: 11px 10px;
+    font-size: 13px;
+    white-space: normal;
+  }
+.article-body table.data-table tbody th {
+    white-space: normal;
+    padding-left: 14px;
+  }
+.article-body table.data-table td.num {
+    white-space: normal;
+  }
+.article-body table.data-table--wide th,
+  .article-body table.data-table--wide td {
+    padding: 10px 5px;
+    font-size: 11px;
+  }
+.article-body table.data-table--wide tbody th {
+    padding-left: 10px;
+  }
+.article-body .data-table-wrap {
+    background-image:
+      linear-gradient(to right, var(--card) 40%, rgba(255,255,255,0)),
+      linear-gradient(to left, var(--card) 40%, rgba(255,255,255,0)),
+      radial-gradient(farthest-side at 0 50%, rgba(var(--ink),0.16), rgba(255,255,255,0)),
+      radial-gradient(farthest-side at 100% 50%, rgba(var(--ink),0.16), rgba(255,255,255,0));
+    background-position: left center, right center, left center, right center;
+    background-repeat: no-repeat;
+    background-size: 30px 100%, 30px 100%, 16px 100%, 16px 100%;
+    background-attachment: local, local, scroll, scroll;
   }
 .article-body .price-card__value {
     font-size: 19px;
